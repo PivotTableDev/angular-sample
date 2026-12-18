@@ -19,30 +19,27 @@ export class PivotTableDemo {
         // Uncomment the line below to connect to your local PivotTableDev server
         // url: "ws://localhost:9501",
         // Step 4.b. Specify the name of your data source
-        name: 'StateNames',
+        name: 'ProductSales',
       },
     },
     slice: {
       rows: [
         {
-          fieldName: 'Year',
+          fieldName: 'Category',
         },
         {
-          fieldName: 'Gender',
-        },
-        {
-          fieldName: 'Name',
+          fieldName: 'Color',
         },
       ],
       values: [
         {
-          fieldName: 'Count',
+          fieldName: 'Price',
           aggregation: 'sum',
         },
       ],
       columns: [
         {
-          fieldName: 'State',
+          fieldName: 'Country',
         },
       ],
     },
